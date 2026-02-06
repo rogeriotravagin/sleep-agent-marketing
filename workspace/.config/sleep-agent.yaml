@@ -1,0 +1,30 @@
+# Configuracao do Sleep Agent Marketing
+versao: "4.0"
+data_criacao: null
+
+# Estrutura do workspace (sera definida no setup)
+estrutura:
+  tipo: null
+  nome: null
+
+# Extensoes disponiveis
+extensoes:
+  - nome: marketing
+    comando: /marketing
+    caminho: extensoes/marketing
+    versao: "2.1"
+  - nome: branding
+    comando: /branding
+    caminho: extensoes/branding
+    versao: "1.1"
+  - nome: dados
+    comando: /dados
+    caminho: extensoes/dados
+    versao: "1.0"
+  - nome: deploy
+    comando: /deploy
+    caminho: extensoes/deploy
+    versao: "1.0"
+
+# Ultima verificacao
+ultima_verificacao: null

@@ -1,4 +1,4 @@
-# Decisoes do Sleep Agent
+# Decisoes do Sleep Agent Marketing
 # Historico de decisoes importantes tomadas
 #
 # Formato:
@@ -7,10 +7,3 @@
 #     motivo: "Por que essa decisao foi tomada"
 #     area: "branding|marketing|oferta|produto|outro"
 #     reversivel: true|false
-
-# Exemplo (remova quando adicionar seus proprios):
-- data: "2026-02-06"
-  decisao: "Adotar sistema de memoria persistente"
-  motivo: "Manter consistencia e aprender com o tempo"
-  area: "sistema"
-  reversivel: true

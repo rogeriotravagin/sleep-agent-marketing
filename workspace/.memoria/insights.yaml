@@ -1,4 +1,4 @@
-# Insights do Sleep Agent
+# Insights do Sleep Agent Marketing
 # Aprendizados e descobertas capturados durante o trabalho
 #
 # Formato:
@@ -7,10 +7,3 @@
 #     insight: "Descricao do aprendizado"
 #     contexto: "Onde/como foi descoberto"
 #     confianca: "alta|media|baixa"
-
-# Exemplo (remova quando adicionar seus proprios):
-- data: "2026-02-06"
-  categoria: "sistema"
-  insight: "Sleep Agent v4 inicializado com sistema de memoria"
-  contexto: "Configuracao inicial"
-  confianca: "alta"

@@ -1,6 +1,5 @@
-# Registry do Sleep Agent
+# Registry do Sleep Agent Marketing
 # Cache centralizado de extensoes e capacidades
-# Atualizado automaticamente pelo Setup
 
 versao: "4.0"
 ultima_atualizacao: null
@@ -9,53 +8,113 @@ ultima_atualizacao: null
 # EXTENSOES REGISTRADAS
 # ============================================================
 extensoes:
-  # Sera populado automaticamente ao executar setup
-  # Formato:
-  # marketing:
-  #   status: ativo
-  #   versao: "2.0"
-  #   caminho: extensoes/marketing
-  #   agentes:
-  #     - nome: copywriter
-  #       maturidade: 3
-  #     - nome: estrategista
-  #       maturidade: 2
-  #   comandos:
-  #     - /marketing
-  #     - /copy
-  #     - /headline
-  #   tarefas: 8
-  #   workflows: 3
+  marketing:
+    status: ativo
+    versao: "2.1"
+    caminho: extensoes/marketing
+    agentes:
+      - nome: copywriter
+        maturidade: 3
+      - nome: estrategista
+        maturidade: 2
+      - nome: trafego
+        maturidade: 2
+    comandos:
+      - /marketing
+      - /copy
+      - /headline
+      - /email
+    tarefas: 8
+    workflows: 3
+
+  branding:
+    status: ativo
+    versao: "1.1"
+    caminho: extensoes/branding
+    agentes:
+      - nome: designer
+        maturidade: 3
+      - nome: uiux
+        maturidade: 2
+      - nome: estrategista
+        maturidade: 2
+      - nome: analista
+        maturidade: 1
+    comandos:
+      - /branding
+      - /brand
+      - /logo
+      - /landing
+    tarefas: 10
+    workflows: 4
+
+  dados:
+    status: ativo
+    versao: "1.0"
+    caminho: extensoes/dados
+    agentes:
+      - nome: cientista
+        maturidade: 2
+      - nome: analista
+        maturidade: 2
+    comandos:
+      - /dados
+      - /dashboard
+      - /relatorio
+    tarefas: 9
+    workflows: 3
+
+  deploy:
+    status: ativo
+    versao: "1.0"
+    caminho: extensoes/deploy
+    agentes:
+      - nome: deployer
+        maturidade: 2
+    comandos:
+      - /deploy
+      - /preview
+      - /domains
+    tarefas: 3
+    workflows: 1
 
 # ============================================================
 # MAPEAMENTO DE COMANDOS
 # ============================================================
 comandos:
-  # Sera populado automaticamente
-  # Formato:
-  # /marketing: marketing
-  # /copy: marketing
-  # /brand: branding
-  # /logo: branding
+  /marketing: marketing
+  /copy: marketing
+  /headline: marketing
+  /email: marketing
+  /branding: branding
+  /brand: branding
+  /logo: branding
+  /landing: branding
+  /dados: dados
+  /dashboard: dados
+  /relatorio: dados
+  /deploy: deploy
+  /preview: deploy
+  /domains: deploy
 
 # ============================================================
 # CAPACIDADES DO SISTEMA
 # ============================================================
 capacidades:
-  total_extensoes: 0
-  total_agentes: 0
-  total_tarefas: 0
-  total_workflows: 0
+  total_extensoes: 4
+  total_agentes: 10
+  total_tarefas: 30
+  total_workflows: 11
 
   por_nivel_maturidade:
-    nivel_3: 0
-    nivel_2: 0
-    nivel_1: 0
+    nivel_3: 2
+    nivel_2: 7
+    nivel_1: 1
 
 # ============================================================
 # INTEGRIDADES
 # ============================================================
 integridade:
   ultima_verificacao: null
-  status: desconhecido
+  status: ok
   problemas: []

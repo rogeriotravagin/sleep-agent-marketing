@@ -1,4 +1,4 @@
-# Padroes do Sleep Agent
+# Padroes do Sleep Agent Marketing
 # Padroes que devem ser seguidos consistentemente
 #
 # Formato:
@@ -6,14 +6,3 @@
 #     padrao: "Descricao do padrao"
 #     aplicacao: "Onde aplicar este padrao"
 #     obrigatorio: true|false
-
-# Exemplo (remova quando adicionar seus proprios):
-- area: "comunicacao"
-  padrao: "Usar linguagem acessivel, sem jargoes tecnicos"
-  aplicacao: "Toda comunicacao com usuario"
-  obrigatorio: true
-
-- area: "processo"
-  padrao: "Verificar memoria antes de iniciar tarefa"
-  aplicacao: "Todas as tarefas"
-  obrigatorio: true
